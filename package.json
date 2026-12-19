@@ -19,7 +19,7 @@
   "author": "Balazs Rozsenich",
   "devDependencies": {
     "duration": "^0.2.0",
-    "glob": "7.1.2",
+    "glob": "14.0.6",
     "html-minifier": "3.5.8",
     "jsonminify": "0.4.1",
     "minifier": "0.8.1",
